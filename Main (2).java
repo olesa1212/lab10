@@ -1,8 +1,8 @@
 void main() {
     Veterinar vet = new Veterinar();
-    Dog dog = new Dog("Собачий корм", "Будка", "Такса");
-    Cat cat = new Cat("Кошачий корм", "Дом", "Черный");
-    Horse horse = new Horse("Лошадиный корм", "Загон", 15);
+    Dog dog = new Dog("Мясо", "Будка", "Бульдог");
+    Cat cat = new Cat("Кошачий корм", "Дом", "Рыжий");
+    Horse horse = new Horse("Яблоки", "Конюшня", 10);
     vet.treatAnimals(dog);
     vet.treatAnimals(cat);
     vet.treatAnimals(horse);
@@ -25,10 +25,10 @@ class Animal{
     }
 }
 class Dog extends Animal{
-    String breed;
-    Dog(String food, String location, String breed){
+    String br;
+    Dog(String food, String location, String breed{
         super(food, location);
-        this.breed = breed;
+        this.br = br;
     }
     @Override
     void makeNoise() {
@@ -51,15 +51,15 @@ class Cat extends Animal{
     }
     @Override
     void makeNoise() {
-        System.out.println("Кошка мяукает");
+        System.out.println("Кот мяукает");
     }
     @Override
     void eat() {
-        System.out.println("Кошка ест" + this.food);
+        System.out.println("Кот ест" + this.food);
     }
     @Override
     void sleep() {
-        System.out.println("Кошка спит");
+        System.out.println("Кот спит");
     }
 }
 class Horse extends Animal{
